@@ -10,3 +10,7 @@ binding = "ASSETS"
 STORE_ID = "st_gP0RoIVhMVFv"
 STORE_NAME = "hola"
 STORE_TYPE = "pi"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "88b283371f0843848e34e50481cafa21"
